@@ -1,2 +1,2 @@
-# Equality-Certificaci-n-Introducci-n-a-Phyton-
-Cudernos y Aprendizajes Durante el Programa
+# Mi Curso de Phyton Cuadernos y laboratorios del curso en Introducción a Phyon
+(En el transcurso iré actualizando)
